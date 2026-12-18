@@ -12,7 +12,8 @@
     "dev:vinext": "npm run build-velite && npm run generate-feed && vite dev --port 3001",
     "build:vinext": "npm run build-velite && npm run generate-feed && vite build",
     "start:vinext": "npm run build-velite && npm run generate-feed && vite preview",
-    "deploy:vinext": "vinext-cloudflare deploy"
+    "deploy:vinext": "vinext-cloudflare deploy",
+    "deploy:vinext:preview": "vinext-cloudflare previews deploy"
   },
   "dependencies": {
     "@serwist/next": "^9.6.0",
